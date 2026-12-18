@@ -1,10 +1,10 @@
 export interface Transaction{
     id:number;
-    type:TransactionMethod;
+    type:TransactionType;
     amount:number;
     date:string;
     categoryId:number;
     note?:string;
 }
 
-export type TransactionMethod = 'income' | 'expense';
+export type TransactionType = 'income' | 'expense';
