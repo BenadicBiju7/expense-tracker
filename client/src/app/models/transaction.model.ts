@@ -8,13 +8,3 @@ export interface Transaction{
 }
 
 export type TransactionMethod = 'income' | 'expense';
-
-const test: Transaction={
-    id:1,
-    type:"income",
-    amount:123,
-    date:"2026-12-18",
-    categoryId:1,
-    note:""
-
-}
