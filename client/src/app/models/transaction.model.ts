@@ -4,7 +4,7 @@ export interface Transaction{
     amount:number;
     date:string;
     categoryId:number;
-    note?:string
+    note?:string;
 }
 
 export type TransactionMethod = 'income' | 'expense';
