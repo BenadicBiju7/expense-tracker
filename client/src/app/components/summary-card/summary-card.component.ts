@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-summary-card',
@@ -9,6 +9,7 @@ import { Component } from '@angular/core';
 })
 export class SummaryCardComponent {
 
-  label: string= "Income";
-  amount: number= 100;
+  @Input({ required: true }) label: string = '';
+  @Input({ required: true }) amount: number = 0;
+
 }
